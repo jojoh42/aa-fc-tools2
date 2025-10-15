@@ -10,7 +10,7 @@ description = "aa-fc-tools"
 readme = "README.md"
 keywords = [
     "allianceauth",
-    "example",
+    "aafctools",
 ]
 license = { file = "LICENSE" }
 authors = [
@@ -39,8 +39,8 @@ dynamic = [
 dependencies = [
     "allianceauth>=4.3.1,<5",
 ]
-urls.Changelog = "https://github.com/ppfeufer/aa-example-plugin/blob/master/CHANGELOG.md"
-urls."Issue / Bug Reports" = "https://github.com/ppfeufer/aa-example-plugin/issues"
+urls.Changelog = "https://github.com/ppfeufer/aa-aa-fc-tools2-plugin/blob/master/CHANGELOG.md"
+urls."Issue / Bug Reports" = "https://github.com/ppfeufer/aa-aa-fc-tools2-plugin/issues"
 
 [tool.hatch.version]
 path = "aa-fc-tools/__init__.py"
